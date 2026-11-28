@@ -65,7 +65,7 @@ const cats = [
   ['commercial-properties', 'Commercial Properties', p => p.type === 'Commercial', img.c2],
   ['farmhouses-villas', 'Farmhouses & Villas', p => ['Farmhouse', 'Villa'].includes(p.type), img.c3],
   ['roi-properties', 'ROI Properties', p => p.type === 'Commercial' || p.status.includes('For Rent'), img.c4],
-];
+].filter(([, , f]) => props.some(f)); // a category with no listings gets no page, menu link or tile
 const nav = [
   ['/', 'Home'],
   ['/about/', 'About'],
@@ -248,7 +248,7 @@ put('/', layout({
 
 <section class="section"><div class="container">
   <div class="section-heading reveal"><h2>Browse By Category</h2><p>Curated by expert real estate agents</p></div>
-  <div class="grid g4">${cats.map(([s, n, f, im]) => `<a class="cat reveal" href="/${s}/"><img src="${im}" alt="" width="900" height="600" loading="lazy"><span class="ov"><h3>${n}</h3><span>${props.filter(f).length} Properties</span></span></a>`).join('')}</div>
+  <div class="grid g${cats.length === 4 ? 4 : 3}">${cats.map(([s, n, f, im]) => `<a class="cat reveal" href="/${s}/"><img src="${im}" alt="" width="900" height="600" loading="lazy"><span class="ov"><h3>${n}</h3><span>${props.filter(f).length} Propert${props.filter(f).length === 1 ? "y" : "ies"}</span></span></a>`).join('')}</div>
 </div></section>
 
 <section class="section soft"><div class="container testi-wrap">
