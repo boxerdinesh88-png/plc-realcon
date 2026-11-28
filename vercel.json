@@ -1,0 +1,35 @@
+{
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "public",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/index-2.html", "destination": "/", "permanent": true },
+    { "source": "/property", "destination": "/properties/", "permanent": true },
+    { "source": "/property/page/:n*", "destination": "/properties/", "permanent": true },
+    { "source": "/agent/lalit-kaushik/page/:n*", "destination": "/agent/lalit-kaushik/", "permanent": true },
+    { "source": "/compare-properties/:rest*", "destination": "/properties/", "permanent": true },
+    { "source": "/property-status/for-sale/:rest*", "destination": "/properties/?status=For%20Sale", "permanent": true },
+    { "source": "/property-status/for-rent/:rest*", "destination": "/properties/?status=For%20Rent", "permanent": true },
+    { "source": "/property-type/residential/:rest*", "destination": "/residential-properties/", "permanent": true },
+    { "source": "/property-type/builder-floors/:rest*", "destination": "/properties/?type=Builder%20Floor", "permanent": true },
+    { "source": "/property-type/bungalow/:rest*", "destination": "/properties/?type=Bungalow", "permanent": true },
+    { "source": "/property-type/farmhouse/:rest*", "destination": "/properties/?type=Farmhouse", "permanent": true },
+    { "source": "/property-type/villa/:rest*", "destination": "/properties/?type=Villa", "permanent": true },
+    { "source": "/property-type/:t(south-delhi-apartment|condominium)/:rest*", "destination": "/properties/?type=Apartment", "permanent": true },
+    { "source": "/property-type/:rest*", "destination": "/properties/", "permanent": true },
+    { "source": "/property-city/:city/:rest*", "destination": "/properties/?q=:city", "permanent": true },
+    { "source": "/property-feature/:feature/:rest*", "destination": "/properties/?q=:feature", "permanent": true },
+    { "source": "/tag/:slug/:rest*", "destination": "/:slug/", "permanent": true },
+    { "source": "/category/:rest*", "destination": "/localities/", "permanent": true },
+    { "source": "/:year(\\d{4})/:rest*", "destination": "/localities/", "permanent": true },
+    { "source": "/:path*/index.html", "destination": "/:path*/", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+    ] }
+  ]
+}

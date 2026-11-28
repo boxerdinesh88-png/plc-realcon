@@ -1,0 +1,36 @@
+{
+  "name": "PLC Realcon",
+  "legal_name": "PLC Realcon Pvt. Ltd.",
+  "url": "https://www.plcrealcon.com",
+  "tagline": "One-Stop Destination for Buying and Selling Luxury Homes and Top-Notch Commercial Spaces.",
+  "description": "PLC Realcon is South Delhi's trusted luxury real estate agent since 1977 — premium villas, builder floors, apartments, bungalows, farmhouses and offices for HNIs, NRIs, industrialists and MNCs.",
+  "phones": ["+91 98911 98800", "+91 98112 55186"],
+  "whatsapp": "919811255186",
+  "emails": ["PLCRealcon@yahoo.com", "Info@plcrealcon.com"],
+  "address": "C 16, Third Floor, LSC, C Block Market, Vasant Vihar, New Delhi 110057",
+  "short_address": "Vasant Vihar, New Delhi",
+  "agent": {
+    "name": "Lalit Kaushik",
+    "role": "Senior Real Estate Advisor",
+    "url": "/agent/lalit-kaushik/",
+    "bio": "I help High Networth Individuals by Offering Personalised real estate Services bouquets in Prime Locations of SOUTH DELHI through Premium Luxury Listings of high-end Properties. I’ve spent two decades excelling in the competitive landscape of South Delhi real estate, establishing a reputation as a well-respected and innovative agent. My business is built on communication, dedication, and transparency. This recipe has helped me rise to the top real estate agent In South Delhi. With my sharp knowledge of the local market, I’ve helped over 500 families & many multinational companies in South Delhi find their desired properties, and I’m confident I can help you find yours too."
+  },
+  "slides": [
+    { "kicker": "Trusted Real Estate Agent for HNIs", "title": "Looking To Buy or Rent a Property?", "text": "Find your dream home with us — premium luxury listings in the prime locations of South Delhi.", "cta": "Explore Properties", "href": "/properties/" },
+    { "kicker": "Since 1977", "title": "South Delhi's Top Luxury Real Estate Agent", "text": "Villas, builder floors, apartments, bungalows and offices — boutique-style solutions for a niche clientele.", "cta": "About Us", "href": "/about/" },
+    { "kicker": "Commercial & Investment", "title": "Premium Offices and ROI Properties", "text": "Buy, sell, rent or lease top-notch commercial spaces with expert guidance at every step.", "cta": "Commercial Properties", "href": "/commercial-properties/" }
+  ],
+  "about_home": [
+    "PLC Realcon is a luxury real estate agent. We help High Networth Individuals, Top Industrialists, NRIs, MNCs, and Investors by offering Personalised Real Estate bouquets services in Prime Locations of SOUTH DELHI through Premium Luxury Listings of high-end Properties, like Villas, Land, Apartments, builder floors, flats, bungalows, duplexes, triplexes or Offices.",
+    "Founded In 1977, We’ve spent decades excelling in the competitive landscape of South Delhi real estate, establishing a class reputation as expert advisors serving boutique-style solutions to a niche clientele. Our business is built on communication, dedication, and transparency.",
+    "With our sharp knowledge of the local market, We’ve helped over 500 families & many multinational companies in South Delhi find their desired properties, and We are confident we can help you find yours too."
+  ],
+  "counters": [[378, "Properties Sold", "home"], [1075, "Properties Leased", "key"], [7, "Real Estate Awards", "award"], [34, "Collaborations", "handshake"]],
+  "testimonials": [
+    { "name": "Sushmita Bedi", "role": "Designer", "text": "Recently we had the pleasure of working with PLC Realcon. From the initial meeting to discuss the sale of our property, through the staging and marketing advice and final sale, we felt informed, supported and constantly in the loop of how everything was going. The professionalism of every member of the team, friendliness and commitment to getting the best sale for us, was second to none. We are delighted with the result they achieved for our family and the experience of working with Lalit and the team." },
+    { "name": "Dr. Amrit Juneja", "role": "Doctor", "text": "We had a good experience buying our first home with PLC Realcon. We dealt primarily with Lalit who was great. Always friendly, helpful, transparent and professional. His communication were on point - regular without being overbearing. Every time I had questions for Lalit, he responded quickly and fully. Thank you for your great service." },
+    { "name": "Rajesh Manglani", "role": "Businessman", "text": "I chose PLC Realcon because they had done such a great job for my daughter and her partner previously and I wasn't disappointed. The property went on the market just about the time that the market was slowing down, sales were taking longer and Covid was rampant. Despite all this Lalit persevered and helped the potential buyers see the benefits of the property. Best real estate agent in south delhi." },
+    { "name": "Aditya Chauhan", "role": "NRI", "text": "Best Real Estate Team with Outstanding Knowledge! I was new to home buying. Lalit was professional and personal! He never made me feel uncomfortable and helped me every step of the way! He explained everything in a way that was easy to understand. Very friendly, experienced and helpful real estate agent. Highly recommend him and his team." },
+    { "name": "Namrata Sen", "role": "Investor", "text": "I cannot recommend them highly enough. They are my go to people for everything Real Estate. It is pretty rare to come across Real Estate agents with their professionalism and knowledge and also an Agent who does everything they say they are going to do. They made the whole real estate investment process stress free and easy for me." }
+  ]
+}
