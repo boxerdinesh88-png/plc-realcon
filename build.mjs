@@ -404,12 +404,14 @@ ${similar.length ? `<section class="section soft"><div class="container"><div cl
 put('/404.html', layout({ path: '/404.html', title: 'Page Not Found', body: `${pageTitle('Page Not Found', [[null, '404']])}<section class="section"><div class="container" style="text-align:center"><p>The page you are looking for has moved or no longer exists.</p><p><a class="btn" href="/properties/">Browse Properties</a> <a class="btn btn-dark" href="/">Go Home</a></p></div></section>` }));
 
 // ---------- Write ----------
+const BASE = (process.env.BASE_PATH || '').replace(/\/$/, '');
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(SRC, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 for (const [f, html] of Object.entries(files)) {
   const dest = path.join(OUT, f);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
-  fs.writeFileSync(dest, html);
+  // GitHub Pages serves the site under /<repo>/, so root-relative links get that prefix there.
+  fs.writeFileSync(dest, BASE ? html.replace(/((?:href|src|action|data-src)="|url\(')\/(?!\/)/g, `$1${BASE}/`) : html);
 }
 const urls = Object.keys(files).filter(f => f !== '/404.html').map(f => site.url + f.replace(/index\.html$/, ''));
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
